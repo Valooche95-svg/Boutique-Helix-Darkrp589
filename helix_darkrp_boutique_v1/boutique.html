@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique — Hélix Roleplay DarkRP</title>
+  <meta name="description" content="Boutique officielle Hélix Roleplay : VIP, VIP+, Fondateur, crédits RP, véhicules et avantages cosmétiques." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/shop.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="navbar" id="top">
+    <a class="brand" href="index.html#accueil">
+      <span class="brand-mark">H</span>
+      <span><strong>HÉLIX</strong><small>ROLEPLAY</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Ouvrir le menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html#accueil">Accueil</a>
+      <a href="index.html#infos">Infos</a>
+      <a href="index.html#metiers">Métiers</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#reglement">Règlement</a>
+      <a href="index.html#staff">Staff</a>
+      <a href="index.html#recrutement">Recrutement</a>
+    </nav>
+    <a class="btn btn-small" href="https://discord.gg/tondiscord" target="_blank">Discord</a>
+  </header>
+
+  <main>
+    <section class="shop-hero">
+      <div class="hero-bg"></div>
+      <div class="shop-title reveal">
+        <p class="eyebrow">Boutique officielle</p>
+        <h1>Soutiens <span>Hélix Roleplay</span> sans casser l'équilibre RP.</h1>
+        <p class="hero-text">Packs VIP, cosmétiques, crédits RP encadrés et véhicules exclusifs. Remplace les liens de paiement par tes liens PayPal, Stripe, Tebex ou Shopify.</p>
+      </div>
+      <aside class="cart card reveal" aria-label="Panier">
+        <h2>Panier</h2>
+        <div id="cartItems" class="cart-items"><p class="muted">Ton panier est vide.</p></div>
+        <div class="cart-total"><span>Total</span><strong id="cartTotal">0,00€</strong></div>
+        <a class="btn" id="checkoutBtn" href="#paiement">Commander</a>
+        <button class="btn btn-ghost" id="clearCart" type="button">Vider</button>
+      </aside>
+    </section>
+
+    <section class="section shop-section">
+      <div class="section-head reveal"><p class="eyebrow">Grades</p><h2>Packs VIP</h2><p>Avantages visibles, utiles, mais pas abusés pour éviter le pay-to-win.</p></div>
+      <div class="shop-grid">
+        <article class="shop-card card reveal" data-category="grade">
+          <div class="shop-badge">Débutant</div><h3>VIP</h3><p class="price-tag">4,99€</p>
+          <ul><li>Grade Discord VIP</li><li>Accès à 2 métiers VIP</li><li>Bonus salaire léger</li><li>Tag chat stylé</li></ul>
+          <button class="btn add-to-cart" data-name="VIP" data-price="4.99">Ajouter au panier</button>
+        </article>
+        <article class="shop-card card featured reveal" data-category="grade">
+          <div class="badge">Populaire</div><h3>VIP+</h3><p class="price-tag">9,99€</p>
+          <ul><li>Avantages VIP inclus</li><li>File prioritaire</li><li>Véhicule exclusif léger</li><li>3 métiers VIP</li></ul>
+          <button class="btn add-to-cart" data-name="VIP+" data-price="9.99">Ajouter au panier</button>
+        </article>
+        <article class="shop-card card reveal" data-category="grade">
+          <div class="shop-badge">Supporter</div><h3>Fondateur</h3><p class="price-tag">19,99€</p>
+          <ul><li>Cosmétiques exclusifs</li><li>Salon Discord privé</li><li>File prioritaire+</li><li>Pack supporter serveur</li></ul>
+          <button class="btn add-to-cart" data-name="Fondateur" data-price="19.99">Ajouter au panier</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shop-section alt">
+      <div class="section-head reveal"><p class="eyebrow">Extras</p><h2>Crédits, véhicules et cosmétiques</h2></div>
+      <div class="shop-grid four">
+        <article class="shop-card card reveal"><h3>50 000$ RP</h3><p class="price-tag small-price">2,99€</p><p>Argent RP encadré pour démarrer sans déséquilibrer le serveur.</p><button class="btn btn-ghost add-to-cart" data-name="50 000$ RP" data-price="2.99">Ajouter</button></article>
+        <article class="shop-card card reveal"><h3>150 000$ RP</h3><p class="price-tag small-price">6,99€</p><p>Pack monnaie pour commerces, voitures et projets RP.</p><button class="btn btn-ghost add-to-cart" data-name="150 000$ RP" data-price="6.99">Ajouter</button></article>
+        <article class="shop-card card reveal"><h3>Véhicule VIP</h3><p class="price-tag small-price">7,99€</p><p>Véhicule exclusif non abusé, parfait pour le style.</p><button class="btn btn-ghost add-to-cart" data-name="Véhicule VIP" data-price="7.99">Ajouter</button></article>
+        <article class="shop-card card reveal"><h3>Pack cosmétique</h3><p class="price-tag small-price">3,99€</p><p>Accessoires, aura visuelle ou tag personnalisé.</p><button class="btn btn-ghost add-to-cart" data-name="Pack cosmétique" data-price="3.99">Ajouter</button></article>
+      </div>
+    </section>
+
+    <section class="section" id="paiement">
+      <div class="section-head reveal"><p class="eyebrow">Paiement</p><h2>Finaliser la commande</h2><p>Version statique : le panier prépare la commande, puis tu relies un moyen de paiement.</p></div>
+      <div class="checkout-grid">
+        <form class="form card reveal" onsubmit="return false;">
+          <input id="buyerDiscord" placeholder="Ton pseudo Discord" />
+          <input id="buyerSteam" placeholder="Ton SteamID / SteamID64" />
+          <textarea id="buyerNote" placeholder="Message optionnel : pack souhaité, pseudo RP, question..."></textarea>
+          <button class="btn" id="copyOrder" type="button">Copier le récapitulatif</button>
+          <small>Après paiement, demande au joueur d’ouvrir un ticket Discord avec le récapitulatif.</small>
+        </form>
+        <div class="card reveal payment-card">
+          <h3>Liens de paiement à remplacer</h3>
+          <p class="muted">Mets ici tes vrais liens PayPal, Stripe Payment Link, Tebex ou Shopify.</p>
+          <a class="btn" href="https://www.paypal.com/" target="_blank">Payer avec PayPal</a>
+          <a class="btn btn-ghost" href="https://stripe.com/payments/payment-links" target="_blank">Payer avec Stripe</a>
+          <a class="btn btn-ghost" href="https://www.tebex.io/" target="_blank">Boutique Tebex</a>
+          <div class="legal-note">Important : indique toujours que les achats soutiennent le serveur et respecte les règles de Facepunch/Steam/Garry’s Mod.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-head reveal"><p class="eyebrow">Infos</p><h2>Livraison des achats</h2></div>
+      <div class="rules reveal">
+        <details open><summary>Comment recevoir mon achat ?</summary><p>Après paiement, ouvre un ticket Discord avec ton SteamID et le récapitulatif de commande.</p></details>
+        <details><summary>Les avantages sont-ils pay-to-win ?</summary><p>Non, les packs sont pensés pour rester équilibrés et ne pas détruire l’économie RP.</p></details>
+        <details><summary>Puis-je modifier les prix ?</summary><p>Oui, change les valeurs data-price dans boutique.html.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="index.html#top"><span class="brand-mark">H</span><span><strong>HÉLIX</strong><small>ROLEPLAY</small></span></a>
+    <p>© 2026 Hélix Roleplay — Boutique non officielle Garry's Mod DarkRP.</p>
+    <div><a href="index.html#reglement">Règlement</a><a href="boutique.html">Boutique</a><a href="https://discord.gg/tondiscord">Discord</a></div>
+  </footer>
+</body>
+</html>
