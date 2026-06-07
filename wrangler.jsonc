@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "boutique-helix-darkrp589",
+  "compatibility_date": "2026-06-07",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "helix_darkrp_boutique_v1"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
